@@ -1,14 +1,13 @@
 
 <img width="1460" height="300" alt="mailmapperrocket" src="https://github.com/user-attachments/assets/8f4e8586-14e2-4a10-a033-aa7e59901b05" />
 
-
-mailMAPPER is an extract, transform, upload solution built on python using open source apps and libraries. mailMAPPER works completely in the background and uses Paperless-ngx as a front-end for document management, Vikunja for task management, and Mattermost for alerts and reports.
+mailMAPPER is an extract, transform, upload solution built on python. mailMAPPER works completely in the background and uses Paperless-ngx as a front-end for document management, Vikunja for task management, and Mattermost for alerts and reports. 
 
 This project provides an efficient oversight for inbox monitoring and email delivery. **mailMAPPER** may be of special interest to Philippine lawyers as it also provides — 
 
 - proof of compliance that they “regularly and diligently monitor the inboxes of their e-mail addresses of record”,
 - proof of compliance that they “ensur[e] that they will be able to receive a transmittal e-mail”, and 
-- a proof of receipt of emails sent to the courts and opposing parties
+- proof of delivery status of emails sent to the courts and opposing parties
 
 
 Current release is mailMAPPER ver. 0.98.8.6b
