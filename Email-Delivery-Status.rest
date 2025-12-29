@@ -25,7 +25,8 @@ Google Workspace has a Compliance feature that can add an additional recipient t
 
 Using the regex expression below on RAW data will catch those strings —
 
-_> (?im)(^content-type:\s*multipart/report\b|report-type\s*=\s*"?delivery-status"?|^content-type:\s*message/delivery-status\b|^(final-recipient|action|status|diagnostic-code):\s*|^return-path:\s*<>|^auto-submitted:\s*auto-(generated|replied)|^from:.*\b(postmaster|mailer-daemon)\b)_
+"(?im)(^content-type:\s*multipart/report\b|report-type\s*=\s*"?delivery-status"?|^content-type:\s*message/delivery-status\b|^(final-recipient|action|status|diagnostic-code):\s*|^return-path:\s*<>|^auto-submitted:\s*auto-(generated|replied)|^from:.*\b(postmaster|mailer-daemon)\b)"
+
 
 Also, these phrases on the message subject —
 
@@ -38,7 +39,7 @@ Also, these phrases on the message subject —
 
 will be captured by this regex expression —
 
-_> (?i)^(Undeliverable:|Delivery Status Notification|Mail delivery failed|Undelivered Mail Returned to Sender|Returned mail|Failure Notice|Delivery failure|Message not delivered)_
+"(?i)^(Undeliverable:|Delivery Status Notification|Mail delivery failed|Undelivered Mail Returned to Sender|Returned mail|Failure Notice|Delivery failure|Message not delivered)"
 
 Matching emails will be dual-delivered to **mailMAPPER**’s inbox. **mailMAPPER** will do a similar regex matching to catch the bounce messages and map them to the original emails in Paperless-ngx. The messages will be tagged as bnc_jud if it’s the email to [judiciary.gov.ph](http://judiciary.gov.ph/) that bounced, or bnc_oth in case of bounced email  to other recipients. 
 
