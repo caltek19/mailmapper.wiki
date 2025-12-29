@@ -7,8 +7,11 @@ DELIVERED in this sense only means that the recipient’s SMTP server accepted t
 
 
 **Bounce Mapping**
+
 From what I understand of email protocols (SMTP), the recipient’s server may initially accept a message for queuing,  but if it later turns out that address doesn't exist, the inbox is full, or if the server rejects the message for some other reason, it will send a DSN (Delivery Status Notification) commonly known as a "Bounce Message" within minutes. If days pass without a bounce message, that means that the message was delivered to the recipient’s inbox.
+
 Google Workspace has a Compliance feature that can add an additional recipient to incoming emails. Rather dual-deliver all incoming messages, I opted to filter for common indicators of a bounce message, such as —
+
 * "Content-Type: multipart/report"
 * "report-type=delivery-status"
 * "message/delivery-status"
