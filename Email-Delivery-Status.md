@@ -6,7 +6,7 @@ Using Google Workspace’s Email Log Search, you can download email logs in comm
 
 > "<CAPKv17i1s8m3Zm2SG4iahq=aWFZrRpvbPZ0mWGjA7hs=zyKUKw@mail.gmail.com>","2025/12/19 09:59:07 UTC","2025/12/19 09:59:15 UTC","sender@domain.com","3326555","email subject","Mixed","3","recipient@domain.com","SMTP_OUT","2025/12/19 09:59:09 UTC","DELIVERED","2a01:111:f403:cc1a::8","Encrypted","250","","",""
 
-The "DELIVERED ... 250" status code means that the recipient's server accepted the email. You can read more about RFC 5321 status codes [here](https://www.rfc-editor.org/rfc/rfc5321.txt)
+The "DELIVERED ... 250" status code means that the recipient's server accepted the email. You can read more about RFC 5321 status codes [here](https://www.rfc-editor.org/rfc/rfc5321.txt).
 
 If you send the log to **mailMAPPER**’s inbox, **mailMAPPER** will match the log with existing documents in Paperless-ngx and add custom fields DEL_STATnn (delivery status) and DEL_IPnn (IP address of recipient) for each email recipient. The status “DELIVERED” in DEL_STATnn means that the recipient’s SMTP server accepted the message. If the email is “DELIVERED” to all recipients’ respective servers, mailMAPPER will tag the document as “delivered”.
 
