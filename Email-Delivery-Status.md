@@ -50,4 +50,4 @@ will be captured by this regex expression —
 
 Matching emails will be dual-delivered to **mailMAPPER**’s inbox. **mailMAPPER** will do a similar regex matching to catch the bounce messages and map them to the original emails in Paperless-ngx. The messages will be tagged as bnc_jud if it’s the email to judiciary.gov.ph that bounced, or bnc_oth in case of bounced email to other recipients. 
 
-The actual delivery to the recipient’s SMTP server plus the absence of a bounce message are indicators that the email was delivered to the recipient’s inbox. Whether that can prevail over the addressee’s denial is an open question.
+The actual delivery to the recipient’s SMTP server plus the absence of a bounce message are strong indicators that the email was delivered to the recipient’s inbox.
