@@ -1,7 +1,7 @@
 
 <img width="1460" height="300" alt="mailmapperrocket" src="https://github.com/user-attachments/assets/8f4e8586-14e2-4a10-a033-aa7e59901b05" />
 
-mailMAPPER is an extract, transform, upload solution built on python. mailMAPPER works completely in the background and uses Paperless-ngx as a front-end for document management, Vikunja for task management, and Mattermost for alerts and reports. 
+mailMAPPER is an extract, transform, upload solution built on python. mailMAPPER works completely in the background and uses Paperless-ngx as a front-end for document management, Vikunja for task management, and Mattermost and SMTP for alerts and reports. 
 
 This project provides an efficient oversight for inbox monitoring and email delivery. **mailMAPPER** also provides — 
 
