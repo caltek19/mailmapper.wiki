@@ -10,7 +10,7 @@ Google Workspace’s Email Log will have entries corresponding to each stage of 
 
 The "DELIVERED ... 250" status code means that the recipient's server accepted the email. You can read more about RFC 5321 status codes [here](https://www.rfc-editor.org/rfc/rfc5321.txt).
 
-If you send the .csv log to **mailMAPPER**’s inbox, **mailMAPPER** will match the log with existing documents in Paperless-ngx and add custom fields DEL_STATnn (delivery status) and DEL_IPnn (IP address of recipient) for each email recipient. The status “DELIVERED” in DEL_STATnn means that the recipient’s SMTP server accepted the message. If the email is “DELIVERED” to all recipients, mailMAPPER will tag the document as **delivered**.
+If you send the .csv log to **mailMAPPER**’s inbox, **mailMAPPER** will match the log with existing documents in Paperless-ngx and add custom field DEL_STATnn (delivery status) for each email recipient. The status “DELIVERED” in DEL_STATnn means that the recipient’s SMTP server accepted the message. If the email is “DELIVERED” to all recipients, mailMAPPER will tag the document as **delivered**.
 
 DELIVERED in this sense only means that the recipient’s SMTP server accepted the message for queuing, not final delivery to the recipient’s inbox.
 
