@@ -1,3 +1,3 @@
 One feature Google Chat is still missing is the ability to forward emails to chat. MailMAPPER allows gmail (or any email client) to forward emails to Mattermost using a bot API. MailMAPPER provisions Mattermost with users from a csv file and creates a direct message (DM) between the user and the bot. The user can forward emails to the mailMAPPER account and specify where the email lands in Mattermost (e.g., the DM, Town Square, or Off Topic, or a channel).
 
-Users in an access control list can also create channels by indicating the channel ID in the email body.
+Users in an access control list can also create channels by indicating the name (or channel ID) in the email body.
