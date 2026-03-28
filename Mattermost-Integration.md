@@ -1,3 +1,3 @@
-One feature Google Chat is still missing is the ability to forward emails to chat. MailMAPPER allows gmail (or any email client) to forward emails to Mattermost using a bot API. MailMAPPER provisions Mattermost with users from a csv file and creates a direct message (DM) between the user and the bot. The user can forward emails to the mailMAPPER's email account and specify where he want the email to land in Mattermost (e.g., the user-bot DM channel, Town Square, Off Topic, or a specific channel).
+One feature Google Chat is still missing is the ability to forward emails to chat. MailMAPPER allows gmail (or any email client) to forward emails to Mattermost using a bot API. MailMAPPER provisions Mattermost with users from a csv file. The user can forward emails and specify where it lands in Mattermost (e.g., the user-bot DM channel, Town Square, Off Topic, or a specific channel).
 
-Users in an access control list can also create channels by indicating the Kimai Project ID in the email body.
+Users in an access control list can also create Mattermost channels by indicating the Kimai Project ID in the email body.
